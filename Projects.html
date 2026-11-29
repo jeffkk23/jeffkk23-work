@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>项目 | 冯卓成 Zhuocheng Feng</title>
+<meta name="description" content="冯卓成的项目：Lucky SHORT AI 剧本业务线、Emotional Byte AI、未知探索 AI 命题、问素中医 AI，以及喵点科技实验室。">
+<meta property="og:title" content="项目 | 冯卓成 Zhuocheng Feng">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#4b4d4e">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="alternate" hreflang="zh-CN" href="https://jeffkk23.work/Projects.html">
+<link rel="alternate" hreflang="en" href="https://jeffkk23.work/en/Projects.html">
+<link rel="alternate" hreflang="x-default" href="https://jeffkk23.work/Projects.html">
+<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="v2.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="bar">
+    <a class="brand" href="./">冯卓成</a>
+    <button class="menu-btn" type="button" aria-label="打开菜单" aria-expanded="false" aria-controls="site-nav"><svg viewBox="0 0 16 16"><rect y="1" width="16" height="2"/><rect y="7" width="16" height="2"/><rect y="13" width="16" height="2"/></svg></button>
+    <nav aria-label="主导航">
+      <ul class="site-nav" id="site-nav">
+        <li><button class="nav-close" type="button" aria-label="关闭菜单">×</button></li>
+        <li><a href="./">首页</a></li>
+        <li><a href="Projects.html" aria-current="page">项目</a></li>
+        <li><a href="Others.html">工作之外</a></li>
+        <li><a class="lang-switch" href="en/Projects.html" hreflang="en" lang="en" aria-label="Switch to English">EN</a></li>
+      </ul>
+    </nav>
+    <div class="nav-overlay"></div>
+  </div>
+</header>
+
+<main id="main-content" class="research-page">
+  <section class="research-hero" aria-labelledby="research-title"><div class="page-width"><h1 id="research-title">项目</h1></div></section>
+  <p class="photo-credit page-width">Lucky SHORT · 未知探索 · 问素 · Emotional Byte AI · 喵点科技实验室</p>
+  <div class="page-width research-body">
+    <p class="research-lead">我不是计算机科班出身，进入 AI 的方式是从熟悉的投资与孵化切入，深度参与几家公司的业务，在真实场景里熟悉技术、产品和工程问题，再自己动手把流程跑起来。</p>
+    <nav class="research-jump" aria-label="项目分类"><a href="#content">内容生产</a><a href="#trusted">可信垂直 AI</a><a href="#lab">实验室</a></nav>
+
+    <section class="research-group" id="content" aria-labelledby="content-title">
+      <p class="eyebrow">01 · 内容生产</p><h2 id="content-title">让一次可用的生成，变成持续运转的产线</h2>
+      <article class="project" id="luckyshort">
+        <div class="project-heading"><h3>Lucky SHORT · AI 剧本业务线</h3><p class="project-meta">合伙人 · 剧本业务负责人</p></div>
+        <p>Lucky SHORT 用 AI 完成短剧的创意、剧本和制作，面向海外市场发行，在 TikTok AI 短剧领域处于头部位置。截至 2026 年 10 月，公司剧目规模超过 <strong>1,000 部</strong>。</p>
+        <p>剧本这条线由我独立带起来。线上的剧本全部由 AI 生成，我负责把对故事的要求拆成模型能执行的步骤，检查结果、追溯问题，再调整生成与质检方法。目前主要有两类做法：</p>
+        <p><strong>结构化改编。</strong>先拆解参考故事的人物关系、情节顺序、冲突与转折，再组织 AI 按对应结构生成剧本，逐项检查关键信息是否完整、人物行为是否合理、分集衔接是否顺畅。</p>
+        <p><strong>学习内核，重新生成。</strong>提炼故事中人物欲望、冲突、悬念和情绪推进的机制，据此生成新的故事设定、人物与情节。我关心的是：模型能否理解一个故事为什么成立，并把规律用于新的创作。</p>
+        <p>为了让这些方法进入实际生产，我把创意、大纲、人物小传、完整剧本和分镜剧本串成连续流程，为每个环节设计提示词、输出格式与质检规则，再用独立的检查器做回归：钩子有没有丢、道具和角色是否前后一致、与参考作品的结构相似度是否在安全线以内。</p>
+        <figure class="project-figure"><a href="images/ls-backend-cast.webp" target="_blank" rel="noopener noreferrer"><img src="images/ls-backend-cast.webp" width="1400" height="817" alt="Lucky SHORT 产线后台的角色资产库"></a><figcaption>Lucky SHORT 产线后台：角色资产一次锁定，全剧复用。</figcaption></figure>
+        <p class="paper-links"><a href="./#press-huxiu">虎嗅报道 ↗</a><a href="./#press-thepaper">澎湃专访 ↗</a><a href="./#press-baijing">白鲸出海 ↗</a></p>
+      </article>
+      <article class="project" id="emotional">
+        <div class="project-heading"><h3>Emotional Byte AI · 角色与语音陪伴</h3><p class="project-meta">联合创始人</p></div>
+        <p>Emotional Byte AI 做以角色为中心的 AI 内容平台 Lumina，面向海外用户提供角色内容、对话与语音陪伴，已经形成付费产品，用户覆盖近 150 个国家。</p>
+        <p>我负责角色与语音陪伴业务线，把角色设定、对话风格和语音表现组织成可复用的流程，持续处理角色一致性、上下文衔接与交互体验的问题。</p>
+        <figure class="project-figure"><a href="images/lumina-chat.webp" target="_blank" rel="noopener noreferrer"><img src="images/lumina-chat.webp" width="1400" height="875" alt="Lumina 角色主页与对话界面"></a><figcaption>Lumina：角色主页与对话。</figcaption></figure>
+      </article>
+    </section>
+
+    <section class="research-group" id="trusted" aria-labelledby="trusted-title">
+      <p class="eyebrow">02 · 可信垂直 AI</p><h2 id="trusted-title">每个结论都要能回溯到依据</h2>
+      <article class="project" id="explorex">
+        <div class="project-heading"><h3>未知探索 ExploreX · AI 智能命题</h3><p class="project-meta">首席财务官</p></div>
+        <p>未知探索服务省级考试院，为高考等考试提供 AI 智能命题服务，已应用于北京、天津、河南的高考场景。业务采用昇腾、鲲鹏算力加国产大模型的本地化部署，数据不出院校。</p>
+        <p>我参与公司经营，也由此接触到 AI 在严肃教育场景中落地的能力要求与工程约束：知识要准确、结果要可靠、数据要安全。</p>
+        <figure class="project-figure"><a href="images/wz-ui-mingti.webp" target="_blank" rel="noopener noreferrer"><img src="images/wz-ui-mingti.webp" width="786" height="470" alt="未知探索 AI 命题系统界面"></a><figcaption>AI 命题系统：材料检索与试题生成。</figcaption></figure>
+      </article>
+      <article class="project" id="wensu">
+        <div class="project-heading"><h3>问素 WENSU · 中医 AI</h3><p class="project-meta">喵点科技发起孵化 · 内测中</p></div>
+        <p>给出有依据的中医建议和能执行的调理方案；需要诊疗时由执业医师接诊，必要时衔接线下。AI 负责整理资料与长期健康陪伴，识别到风险信号即提示就医。</p>
+        <figure class="project-figure overview-figure"><a href="images/wensu-panorama.webp" target="_blank" rel="noopener noreferrer"><img src="images/wensu-panorama.webp" width="1800" height="1272" alt="问素产品全景图"></a><figcaption>问素产品全景图（2026.10）。点开看大图。</figcaption></figure>
+      </article>
+    </section>
+
+    <section class="research-group earlier-work" id="lab" aria-labelledby="lab-title">
+      <p class="eyebrow">03 · 实验室</p><h2 id="lab-title">自己动手，把流程跑起来</h2>
+      <p class="group-intro">2026 年起，我借助 Claude Code 等 AI 编程工具自己开发原型，购置本地算力部署开源模型，边做边补基础。这些能力先服务自己的产品，再输出给合作的公司。</p>
+      <article class="project">
+        <div class="project-heading"><h3>短剧成片精剪流水线</h3><p class="project-meta">喵点科技实验室 · 独立开发</p></div>
+        <p>从逐段转写、字幕对齐、配乐、转场到片尾定格与封面，整季批量处理。每一步都有自动质检：字幕是否溢出画面、与声音是否对齐，配乐是否压住对白，交付文件是否与分镜对得上。</p>
+      </article>
+      <article class="project">
+        <div class="project-heading"><h3>本地大模型工作站</h3><p class="project-meta">Mac Studio M3 Ultra · 512GB 统一内存</p></div>
+        <p>在本地运行开源大模型，做推理对比、评测与小规模微调尝试；同一个模型为什么会产生不同的结果、改动以后是否真的变好了，都在这里先验证。</p>
+      </article>
+      <article class="project">
+        <div class="project-heading"><h3>多智能体协作开发</h3><p class="project-meta">Claude Code · Codex</p></div>
+        <p>多个编码智能体并行开发，代码、文档、质检走同一套流程。这个主页和 <a href="https://miaodot.com" target="_blank" rel="noopener noreferrer">喵点科技官网</a> 都是这样做出来的。</p>
+      </article>
+    </section>
+  </div>
+  <div class="closing-note page-width"><a href="./#selected">精选项目 ↗</a><a href="mailto:jeffkk23@vip.126.com">联系我 ↗</a></div>
+</main>
+
+<footer class="site-footer"><p>©Copyright 2026 by 冯卓成 Zhuocheng Feng</p></footer>
+<script src="site.js" defer></script>
+</body>
+</html>

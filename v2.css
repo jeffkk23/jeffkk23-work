@@ -1,0 +1,66 @@
+/* jeffkk23.work v2: builder/researcher minimalism (refs: ysymyth.github.io, karpathy.ai, colah.github.io).
+   Loaded after site.css. Overrides header/footer on every page; .v2 scopes the new homepage. */
+:root { --ink: #1f2326; --muted: #6b7175; --line: #e6e7e6; --blue: #2f6f97; }
+body { background: #fdfdfc; }
+
+/* header: white, hairline, name on the left */
+.site-header { background: #fdfdfc; border-bottom: 1px solid var(--line); }
+.site-header .bar { justify-content: space-between; min-height: 60px; }
+.brand { font-family: var(--sans); font-weight: 600; font-size: .95rem; color: var(--ink); letter-spacing: .01em; }
+.brand:hover { text-decoration: none; color: var(--blue); }
+.site-nav a { font-size: .9rem; font-weight: 500; color: #3a3f42; }
+.site-nav a[aria-current="page"] { color: var(--ink); border-bottom-color: var(--ink); }
+@media (max-width: 767px) { .site-nav a { color: #fff; } }
+.site-footer { background: transparent; color: var(--muted); border-top: 1px solid var(--line); min-height: 0; padding: 26px 20px 34px; font-size: .78rem; }
+
+/* homepage */
+.v2 { width: min(760px, calc(100% - 48px)); margin: 0 auto; padding: 64px 0 40px; }
+.v2 h2 { font-family: var(--sans); font-size: 1rem; font-weight: 600; letter-spacing: .01em; margin: 0 0 18px; color: var(--ink); }
+.v2 section { padding: 34px 0; border-top: 1px solid var(--line); }
+.v2 p { margin: 0 0 14px; }
+
+.hero { display: grid; grid-template-columns: minmax(0,1fr) 132px; gap: 40px; align-items: start; padding-bottom: 40px; }
+.hero h1 { font-family: var(--sans); font-size: clamp(1.9rem, 3.4vw, 2.4rem); font-weight: 600; letter-spacing: -.02em; margin: 0 0 6px; }
+.hero .alt-name { display: block; color: var(--muted); font-size: .95rem; font-weight: 400; letter-spacing: .02em; margin-top: 6px; }
+.hero .lead { font-size: 1.22rem; line-height: 1.6; color: var(--ink); margin: 22px 0 16px; max-width: 34em; }
+.hero .bio { color: #4a5054; font-size: .97rem; max-width: 36em; }
+.hero .portrait { width: 132px; height: 132px; margin: 8px 0 0; border-radius: 50%; }
+.links { display: flex; flex-wrap: wrap; gap: 8px 22px; margin-top: 20px; font-size: .9rem; }
+.links a { color: var(--blue); }
+
+.work { list-style: none; margin: 0; padding: 0; }
+.work li { padding: 16px 0; }
+.work li:first-child { padding-top: 0; }
+.work h3 { font-family: var(--sans); font-size: 1.04rem; font-weight: 600; margin: 0 0 4px; }
+.work p { margin: 0; color: #4a5054; font-size: .95rem; }
+.work .meta { color: var(--muted); font-size: .8rem; margin-top: 4px; }
+.work .meta a { margin-right: 16px; }
+
+.questions { margin: 0; padding-left: 1.2em; }
+.questions li { padding: 5px 0; font-size: .97rem; color: #3a3f42; }
+
+.timeline { list-style: none; margin: 0; padding: 0; }
+.timeline li { display: grid; grid-template-columns: 64px minmax(0,1fr); gap: 16px; padding: 7px 0; font-size: .95rem; }
+.timeline time { color: var(--muted); font-size: .82rem; padding-top: 2px; }
+.timeline b { font-weight: 600; }
+.timeline span { color: var(--muted); }
+.timeline small { display: block; color: var(--muted); font-size: .84rem; }
+
+.edu { margin: 0; padding: 0; list-style: none; font-size: .95rem; }
+.edu li { padding: 4px 0; }
+.edu span { color: var(--muted); }
+
+.v2 .press-list { border-top: 0; }
+.v2 .press-item:first-child { border-top: 1px solid var(--line); }
+.v2 .press-title { font-family: var(--sans); font-size: .95rem; }
+.v2 .press-note { margin-top: 12px !important; }
+
+.outro { font-size: .95rem; color: #4a5054; }
+
+@media (max-width: 640px) {
+  .v2 { padding-top: 36px; }
+  .hero { grid-template-columns: minmax(0,1fr); gap: 0; }
+  .hero .portrait { order: -1; width: 96px; height: 96px; margin: 0 0 20px; }
+  .hero .lead { font-size: 1.1rem; }
+  .timeline li { grid-template-columns: 52px minmax(0,1fr); gap: 12px; }
+}
